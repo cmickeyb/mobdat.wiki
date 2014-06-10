@@ -12,7 +12,11 @@ Mobdat comes with example configuration files that are ready to be executed. To 
 4. In OpenSim source folder, move to the bin directory, and copy OpenSim.ini.example to OpenSim.ini.
 5. Create a file in the folder bin/Regions called Region.ini. The content of Region.ini is written after these steps.
 6. Default database is SQLite. If you experience crashes with OpenSim and SQLite, configure another DB in bin/config-include/StandAloneCommon.ini
-7. In bin, run mono OpenSim.exe
+7. Copy mobdat/networks/fullnet/assets.iar and mobdat/networks/fullnet/fullnet.oar to the bin folder
+8. In bin, run mono OpenSim.exe
+9. In the OpenSim console, type "create user <first_name> <last_name>", replace first and last name with whatever name you wish. Follow instructions to complete user creation
+10. Type in opensim console: `load oar fullnet.oar`
+11. Type in opensim console: `load iar -m <first_name> <last_name> Objects assets.iar`
 
 **Region.ini**
 > 
@@ -32,3 +36,14 @@ SizeX = 1536<br>
 SizeY = 1536<br>
 > 
 
+## Configure mobdat
+
+From the previous steps, OpenSimulator should now be running. To configure mobdat, follow the next steps:
+
+1. Go to scisim-addons/script/python and run `sudo python setup.py install`. That install the RemoteControl tools for OpenSimulator on your python path.
+2. The script simauth.py should have been installed in your path, and can invoked anywhere. Invoke simauth: `simauth.py --av_name "<first_name> <last_name>" --endpoint http://127.0.0.1:9000/Dispatcher/`, replacing first and last name from one chosen in the previous section.
+3. Copy and paste the 3 export commands generated from last step to the terminal. Those variables are the capability keys that give access to the simulator.
+4. CD into mobdat and run `./scripts/builder --config=networks/fullnet/settings.js`
+5. Still in mobdat, run `netconvert networks/fullnet/fullnet.netccfg`
+6. Now run `./scripts/mobdat --config=networks/fullnet/settings.js`
+7. The initialization takes about 10 minutes. After its over, a mobdat console will appear. Type `start` to start execution.
