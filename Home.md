@@ -17,6 +17,7 @@ Mobdat comes with example configuration files that are ready to be executed. To 
 9. In the OpenSim console, type "create user <first_name> <last_name>", replace first and last name with whatever name you wish. Follow instructions to complete user creation
 10. Type in opensim console: `load oar fullnet.oar`
 11. Type in opensim console: `load iar -m <first_name> <last_name> Objects assets.iar`
+12. Download a viewer (Firestorm and Singularity are favorites) and login with the first/last name and password. Pay attention to the grid option when typing login information. You want to login to localhost. Most viewers have localhost grid option available, if not, you need to go to preferences and add the grid: 127.0.0.1:9000
 
 **Region.ini**
 > 
