@@ -4,6 +4,12 @@ Welcome to the mobdat wiki!
 
 Mobdat comes with example configuration files that are ready to be executed. To run the demo, follow the next steps.
 
+## Install libraries
+
+We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one library for now, but leaving this step here for future requirements.
+
+1. sudo apt-get install python-pymongo 
+
 ## Set up OpenSimulator
 
 1. Download OpenSimulator source, mobdat, and scisim-addons, and unpack them.
