@@ -16,15 +16,27 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 2. Copy the content of scisim-addons to the folder addon-modules in the OpenSimulator source folder.
 3. Compile OpenSimulator by running ./prebuild.sh (or .bat if Windows), and xbuild (or compile.bat, in Windows)
 4. In OpenSim source folder, move to the bin directory, and copy OpenSim.ini.example to OpenSim.ini.
-5. Create a file in the folder bin/Regions called Region.ini. The content of Region.ini is written after these steps.
-6. Default database is SQLite. If you experience crashes with OpenSim and SQLite, configure another DB in bin/config-include/StandAloneCommon.ini
-7. Copy mobdat/networks/fullnet/assets.iar and mobdat/networks/fullnet/fullnet.oar to the bin folder
-8. In bin, run mono OpenSim.exe
-9. In the OpenSim console, type "create user <first_name> <last_name>", replace first and last name with whatever name you wish. Follow instructions to complete user creation
-10. Type in opensim console: `load oar fullnet.oar`
-11. Type in opensim console: `load iar -m <first_name> <last_name> Objects assets.iar`
-12. Download a viewer (Firestorm and Singularity are favorites) and login with the first/last name and password. Pay attention to the grid option when typing login information. You want to login to localhost. Most viewers have localhost grid option available, if not, you need to go to preferences and add the grid: 127.0.0.1:9000
+5. Append two ini files to OpenSim.ini
+5.1 Dispatcher.ini, located in scisim-addons/dispatcher/Dispatcher/Dispatcher.ini.example
+5.2 JsonStore.ini, located in a block after these instructions
+6. Create a file in the folder bin/Regions called Region.ini. The content of Region.ini is written after these instructions.
+7. Default database is SQLite. If you experience crashes with OpenSim and SQLite, configure another DB in bin/config-include/StandAloneCommon.ini
+8. Copy mobdat/networks/fullnet/assets.iar and mobdat/networks/fullnet/fullnet.oar to the bin folder
+9. In bin, run mono OpenSim.exe
+10. In the OpenSim console, type "create user <first_name> <last_name>", replace first and last name with whatever name you wish. Follow instructions to complete user creation
+11. Type in opensim console: `load oar fullnet.oar`
+12. Type in opensim console: `load iar -m <first_name> <last_name> Objects assets.iar`
+13. Download a viewer (Firestorm and Singularity are favorites) and login with the first/last name and password. Pay attention to the grid option when typing login information. You want to login to localhost. Most viewers have localhost grid option available, if not, you need to go to preferences and add the grid: 127.0.0.1:9000
 
+**JsonStore.ini**
+>
+;; --------------------------------------------------
+[JsonStore]
+
+EnableObjectStore = True
+Enabled = True
+MaxStringSpace = 0
+>
 **Region.ini**
 > 
 [Fullnet]
