@@ -30,15 +30,15 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 
 **JsonStore.ini**
 >
-;; --------------------------------------------------
 [JsonStore]<br>
 EnableObjectStore = True<br>
 Enabled = True<br>
 MaxStringSpace = 0<br>
->
+
+
 **Region.ini**
 > 
-[Fullnet]
+[Fullnet]<br>
 RegionUUID = d68ae2a1-441b-433d-83ad-df60d7624562 <br>
 Location = 1000,1000<br>
 InternalAddress = 0.0.0.0<br>
