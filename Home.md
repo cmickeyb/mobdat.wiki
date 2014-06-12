@@ -33,9 +33,9 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 ;; --------------------------------------------------
 [JsonStore]
 
-EnableObjectStore = True
-Enabled = True
-MaxStringSpace = 0
+EnableObjectStore = True<br>
+Enabled = True<br>
+MaxStringSpace = 0<br>
 >
 **Region.ini**
 > 
