@@ -16,9 +16,9 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 2. Copy the content of scisim-addons to the folder addon-modules in the OpenSimulator source folder.
 3. Compile OpenSimulator by running ./prebuild.sh (or .bat if Windows), and xbuild (or compile.bat, in Windows)
 4. In OpenSim source folder, move to the bin directory, and copy OpenSim.ini.example to OpenSim.ini.
-5. Append two ini files to OpenSim.ini
-5.1 Dispatcher.ini, located in scisim-addons/dispatcher/Dispatcher/Dispatcher.ini.example
-5.2 JsonStore.ini, located in a block after these instructions
+5. Append two ini files to OpenSim.ini <br>
+5.1 Dispatcher.ini, located in scisim-addons/dispatcher/Dispatcher/Dispatcher.ini.example <br>
+5.2 JsonStore.ini, located in a block after these instructions <br>
 6. Create a file in the folder bin/Regions called Region.ini. The content of Region.ini is written after these instructions.
 7. Default database is SQLite. If you experience crashes with OpenSim and SQLite, configure another DB in bin/config-include/StandAloneCommon.ini
 8. Copy mobdat/networks/fullnet/assets.iar and mobdat/networks/fullnet/fullnet.oar to the bin folder
