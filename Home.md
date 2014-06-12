@@ -31,8 +31,7 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 **JsonStore.ini**
 >
 ;; --------------------------------------------------
-[JsonStore]
-
+[JsonStore]<br>
 EnableObjectStore = True<br>
 Enabled = True<br>
 MaxStringSpace = 0<br>
