@@ -16,9 +16,10 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 2. Copy the content of scisim-addons to the folder addon-modules in the OpenSimulator source folder.
 3. Compile OpenSimulator by running ./prebuild.sh (or .bat if Windows), and xbuild (or compile.bat, in Windows)
 4. In OpenSim source folder, move to the bin directory, and copy OpenSim.ini.example to OpenSim.ini.
-5. Append two ini files to OpenSim.ini <br>
+5. Place three files in bin/config <br>
 5.1 Dispatcher.ini, located in scisim-addons/dispatcher/Dispatcher/Dispatcher.ini.example <br>
-5.2 JsonStore.ini, located in a block after these instructions <br>
+5.2 JsonStore.ini, located after these instructions <br>
+5.3 XEngineOverride.ini, located after these instructions
 6. Create a file in the folder bin/Regions called Region.ini. The content of Region.ini is written after these instructions.
 7. Default database is SQLite. If you experience crashes with OpenSim and SQLite, configure another DB in bin/config-include/StandAloneCommon.ini
 8. Copy mobdat/networks/fullnet/assets.iar and mobdat/networks/fullnet/fullnet.oar to the bin folder
@@ -27,6 +28,25 @@ We are assuming Ubuntu, but other Linux-based OS will behave similarly. Just one
 11. Type in opensim console: `load oar fullnet.oar`
 12. Type in opensim console: `load iar -m <first_name> <last_name> Objects assets.iar`
 13. Download a viewer (Firestorm and Singularity are favorites) and login with the first/last name and password. Pay attention to the grid option when typing login information. You want to login to localhost. Most viewers have localhost grid option available, if not, you need to go to preferences and add the grid: 127.0.0.1:9000
+
+**XEngineOverride.ini**
+> 
+[XEngine]<br>
+AllowLightShareFunctions = True<br>
+AllowMODFunctions = True<br>
+AllowOSFunctions = True<br>
+AllowedCompilers = "lsl,cs"<br>
+AppDomainLoading = False<br>
+CompileWithDebugInformation = False<br>
+DisableUndergroundMovement = False<br>
+Enabled = True<br>
+MaxScriptEventQueue = 300<br>
+OSFunctionThreatLevel = "Severe"<br>
+ScriptDelayFactor = 0.0<br>
+ScriptDistanceLimitFactor = 50.0<br>
+ScriptStopStrategy = "co-op"<br>
+SensorMaxRange = 256.0<br>
+SensorMaxResults = 24<br>
 
 **JsonStore.ini**
 >
